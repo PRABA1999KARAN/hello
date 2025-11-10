@@ -1,0 +1,5 @@
+print ("what is your first name")
+firstname=input()
+print ("what is your last name")
+lastname=input()
+print ("hey"+firstname+""+lastname+"")
